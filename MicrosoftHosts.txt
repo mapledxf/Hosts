@@ -1,26 +1,26 @@
 # Hosts Start 
+20.190.190.130                 login.live.com
+40.126.62.129                  login.live.com
+20.190.190.129                 login.live.com
 20.190.190.194                 login.live.com
 20.190.190.195                 login.live.com
-20.190.190.132                 login.live.com
-40.126.62.132                  login.live.com
-20.190.190.129                 login.live.com
-20.190.190.196                 login.live.com
-20.190.190.130                 login.live.com
 40.126.62.130                  login.live.com
+20.190.190.196                 login.live.com
+20.190.190.131                 login.live.com
 20.190.190.130                 account.live.com
+20.190.190.131                 account.live.com
+40.126.62.130                  account.live.com
+40.126.62.129                  account.live.com
+20.190.190.196                 account.live.com
+20.190.190.195                 account.live.com
 20.190.190.194                 account.live.com
 20.190.190.129                 account.live.com
-40.126.62.130                  account.live.com
-20.190.190.196                 account.live.com
-40.126.62.132                  account.live.com
-20.190.190.195                 account.live.com
-20.190.190.132                 account.live.com
 # No resolution for livefilestore.com livefilestore.com
 150.171.22.11                  docs.live.net
 2620:1ec:50::11                docs.live.net
 13.107.137.11                  onedrive.live.com
 13.107.139.11                  onedrive.live.com
-168.62.7.82                    skyapi.live.net
+52.225.51.39                   skyapi.live.net
 150.171.22.11                  skyapi.onedrive.live.com
 2620:1ec:50::11                skyapi.onedrive.live.com
 # No resolution for l.live.net l.live.net
@@ -28,54 +28,52 @@
 2620:1ec:50::11                api.onedrive.com
 # No resolution for users.storage.live.com users.storage.live.com
 168.62.216.242                 storage.live.com
-13.107.246.70                  logincdn.msauth.net
-2620:1ec:bdf::70               logincdn.msauth.net
-13.107.246.70                  acctcdn.msauth.net
-2620:1ec:bdf::70               acctcdn.msauth.net
+13.107.246.40                  logincdn.msauth.net
+2620:1ec:bdf::40               logincdn.msauth.net
+13.107.246.40                  acctcdn.msauth.net
+2620:1ec:bdf::40               acctcdn.msauth.net
 # No resolution for progdownload.zune.net progdownload.zune.net
-184.28.148.8                   gameclipscontent-d2009.xboxlive.com
-2600:1409:9800:1a89::57        gameclipscontent-d2009.xboxlive.com
-2600:1409:9800:1a8d::57        gameclipscontent-d2009.xboxlive.com
-23.46.216.159                  images-eds.xboxlive.com
-23.46.216.135                  images-eds.xboxlive.com
-2600:1409:9800:be::172e:e48e   images-eds.xboxlive.com
-2600:1409:9800:be::172e:e487   images-eds.xboxlive.com
-23.46.228.144                  xbl-smooth.xboxlive.com
-23.46.228.142                  xbl-smooth.xboxlive.com
-2600:1406:2e00:2a::172c:e5d8   xbl-smooth.xboxlive.com
-2600:1406:2e00:2a::172c:e5d1   xbl-smooth.xboxlive.com
-23.40.24.9                     titlehub.xboxlive.com
+23.56.212.9                    gameclipscontent-d2009.xboxlive.com
+2600:141b:1c00:208b::57        gameclipscontent-d2009.xboxlive.com
+2600:141b:1c00:20a0::57        gameclipscontent-d2009.xboxlive.com
+23.218.218.135                 images-eds.xboxlive.com
+23.218.218.142                 images-eds.xboxlive.com
+2600:1408:c400:29::17da:da49   images-eds.xboxlive.com
+2600:1408:c400:29::17da:da48   images-eds.xboxlive.com
+173.223.163.209                xbl-smooth.xboxlive.com
+173.223.163.210                xbl-smooth.xboxlive.com
+2600:1408:c400:58::17d5:9e4c   xbl-smooth.xboxlive.com
+2600:1408:c400:58::17d5:9e54   xbl-smooth.xboxlive.com
+23.56.212.9                    titlehub.xboxlive.com
 # No resolution for compass.xboxlive.com compass.xboxlive.com
-23.40.24.9                     xnotify.xboxlive.com
-40.90.8.84                     activityhub.xboxlive.com
+23.56.212.9                    xnotify.xboxlive.com
+20.201.200.54                  activityhub.xboxlive.com
 # No resolution for xboxcare.xboxlive.com xboxcare.xboxlive.com
-23.40.24.9                     images-eds-ssl.xboxlive.com
-2600:1409:9800:1a8d::57        images-eds-ssl.xboxlive.com
-2600:1409:9800:1a89::57        images-eds-ssl.xboxlive.com
-199.46.35.124                  rta.xboxlive.com
-23.45.136.9                    peoplehub.xboxlive.com
+23.56.212.9                    images-eds-ssl.xboxlive.com
+2600:141b:f000:c087::57        images-eds-ssl.xboxlive.com
+2600:141b:f000:c0b2::57        images-eds-ssl.xboxlive.com
+199.46.35.128                  rta.xboxlive.com
+23.48.8.9                      peoplehub.xboxlive.com
 # No resolution for editorial.xboxlive.comedge.microsoft.com editorial.xboxlive.comedge.microsoft.com
-23.46.216.156                  msedgeextensions.sf.tlu.dl.delivery.mp.microsoft.com
-23.46.216.132                  msedgeextensions.sf.tlu.dl.delivery.mp.microsoft.com
-2600:1406:2e00:62::172e:d89c   msedgeextensions.sf.tlu.dl.delivery.mp.microsoft.com
-2600:1406:2e00:62::172e:d884   msedgeextensions.sf.tlu.dl.delivery.mp.microsoft.com
+23.15.3.140                    msedgeextensions.sf.tlu.dl.delivery.mp.microsoft.com
+2.18.67.17                     msedgeextensions.sf.tlu.dl.delivery.mp.microsoft.com
+2600:1408:a:201::212:4311      msedgeextensions.sf.tlu.dl.delivery.mp.microsoft.com
+2600:1408:a:203::170f:38c      msedgeextensions.sf.tlu.dl.delivery.mp.microsoft.com
 94.245.104.73                  next-services.apps.microsoft.com
-23.213.230.73                  tlu.dl.delivery.mp.microsoft.com
-23.213.230.77                  tlu.dl.delivery.mp.microsoft.com
-2600:1406:2e00:4d::172e:d857   tlu.dl.delivery.mp.microsoft.com
-2600:1406:2e00:4d::172e:d848   tlu.dl.delivery.mp.microsoft.com
-146.75.42.172                  dl.delivery.mp.microsoft.com
-2a04:4e42:7a::684              dl.delivery.mp.microsoft.com
-23.44.229.229                  assets1.xboxlive.cn
-23.44.229.217                  assets1.xboxlive.cn
-2600:1406:2e00:4d::172e:d850   assets1.xboxlive.cn
-2600:1406:2e00:4d::172e:d853   assets1.xboxlive.cn
-23.44.229.229                  assets2.xboxlive.cn
-23.44.229.217                  assets2.xboxlive.cn
-2600:1406:2e00:4d::172e:d853   assets2.xboxlive.cn
-2600:1406:2e00:4d::172e:d850   assets2.xboxlive.cn
+140.248.150.172                tlu.dl.delivery.mp.microsoft.com
+2a04:4e42:77::684              tlu.dl.delivery.mp.microsoft.com
+109.61.38.38                   dl.delivery.mp.microsoft.com
+2a03:90c0:888c::888c           dl.delivery.mp.microsoft.com
+23.15.3.149                    assets1.xboxlive.cn
+23.15.3.139                    assets1.xboxlive.cn
+2600:1408:c400:a::17cd:6931    assets1.xboxlive.cn
+2600:1408:c400:a::17cd:690c    assets1.xboxlive.cn
+23.15.3.149                    assets2.xboxlive.cn
+23.15.3.139                    assets2.xboxlive.cn
+2600:1408:c400:a::17cd:690c    assets2.xboxlive.cn
+2600:1408:c400:a::17cd:6931    assets2.xboxlive.cn
 
-# Last update at 2026-12-26 11:56:25 (Beijing Time)
+# Last update at 2026-12-26 20:09:57 (Beijing Time)
 # Star me GitHub url: https://github.com/JohyC/Hosts
 # Hosts End 
 
