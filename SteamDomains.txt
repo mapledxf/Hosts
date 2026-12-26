@@ -1,46 +1,44 @@
 # Hosts Start 
 # No resolution for kamaihd.net kamaihd.net
-104.103.127.20                 steamgames.com
-104.103.127.20                 steampowered.com
-184.30.152.223                 steamcommunity.com
-23.219.78.68                   cdn.steampowered.com
-23.219.78.74                   cdn.steampowered.com
-184.30.150.210                 api.steampowered.com
-184.30.150.197                 api.steampowered.com
-184.30.150.214                 api.steampowered.com
-184.30.150.209                 api.steampowered.com
-23.219.78.74                   cdn.steampowered.com
-23.219.78.68                   cdn.steampowered.com
+23.54.38.48                    steamgames.com
+23.54.38.48                    steampowered.com
+23.45.136.230                  steamcommunity.com
+23.46.228.135                  cdn.steampowered.com
+23.46.228.138                  cdn.steampowered.com
+23.59.88.77                    api.steampowered.com
+23.59.88.74                    api.steampowered.com
+23.46.228.138                  cdn.steampowered.com
+23.46.228.135                  cdn.steampowered.com
 95.101.163.109                 help.steampowered.com
 # No resolution for steampoweredmedia.com steampoweredmedia.com
-23.53.122.77                   cdn.steamcommunity.com
-23.53.122.78                   cdn.steamcommunity.com
-23.53.122.132                  media.steampowered.com
-23.53.122.135                  media.steampowered.com
-184.30.154.118                 store.steampowered.com
-23.46.228.76                   cdn.akamai.steamstatic.com
-23.46.228.75                   cdn.akamai.steamstatic.com
-23.53.122.147                  cdn.store.steampowered.com
-23.53.122.143                  cdn.store.steampowered.com
-125.77.161.213                 store.st.dl.bscstorage.net
-101.227.21.27                  store.st.dl.bscstorage.net
-125.77.161.214                 store.st.dl.bscstorage.net
+23.219.78.204                  cdn.steamcommunity.com
+23.219.78.213                  cdn.steamcommunity.com
+23.219.78.199                  media.steampowered.com
+23.219.78.205                  media.steampowered.com
+23.37.18.120                   store.steampowered.com
+23.44.175.70                   cdn.akamai.steamstatic.com
+23.44.175.81                   cdn.akamai.steamstatic.com
+23.46.228.134                  cdn.store.steampowered.com
+23.46.228.137                  cdn.store.steampowered.com
 150.138.37.53                  store.st.dl.bscstorage.net
-101.227.21.28                  store.st.dl.bscstorage.net
-150.138.37.45                  store.st.dl.bscstorage.net
+125.77.161.213                 store.st.dl.bscstorage.net
 116.169.180.155                store.st.dl.bscstorage.net
 116.169.180.156                store.st.dl.bscstorage.net
-104.103.127.20                 storefront.steampowered.com
+101.227.21.27                  store.st.dl.bscstorage.net
+150.138.37.45                  store.st.dl.bscstorage.net
+101.227.21.28                  store.st.dl.bscstorage.net
+125.77.161.214                 store.st.dl.bscstorage.net
+23.54.38.48                    storefront.steampowered.com
 67.211.78.196                  store.st.dl.pinyuncloud.com
 67.211.78.196                  media.st.dl.pinyuncloud.com
-23.46.228.77                   store.akamai.steamstatic.com
-23.46.228.69                   store.akamai.steamstatic.com
-23.53.122.77                   steamcommunity-a.akamaihd.net
-23.53.122.78                   steamcommunity-a.akamaihd.net
-23.46.228.81                   community.akamai.steamstatic.com
-23.46.228.72                   community.akamai.steamstatic.com
+23.44.175.77                   store.akamai.steamstatic.com
+23.44.175.68                   store.akamai.steamstatic.com
+23.219.78.204                  steamcommunity-a.akamaihd.net
+23.219.78.213                  steamcommunity-a.akamaihd.net
+23.44.175.77                   community.akamai.steamstatic.com
+23.44.175.68                   community.akamai.steamstatic.com
 
-# Last update at 2026-12-26 06:19:41 (Beijing Time)
+# Last update at 2026-12-26 11:56:25 (Beijing Time)
 # Star me GitHub url: https://github.com/JohyC/Hosts
 # Hosts End 
 
